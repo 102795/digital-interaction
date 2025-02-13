@@ -40,3 +40,10 @@ function video3(){
           
         }
     
+        function video6(){
+
+            let mainvideocontainer = document.getElementById("mainvideo");
+            
+            mainvideocontainer.innerHTML = '<iframe src="https://www.youtube.com/embed/WPywfWMPgt4?si=ZQ7sf8X06-A3Aoi0"  style="width: 100%; height: 100%; object-fit: cover;title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
+              
+            }

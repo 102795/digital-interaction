@@ -40,13 +40,15 @@ body{
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
+    
 }
 
-#video1, #video2, #video3, #video4, #video5{
+#video1, #video2, #video3, #video4, #video5, #video6{
     border: 4px solid white;
     cursor: pointer;
 }
 
-#video1:hover, #video2:hover, #video3:hover, #video4:hover, #video5:hover{
+#video1:hover, #video2:hover, #video3:hover, #video4:hover, #video5:hover, #video6:hover{
    transform: scale(1.1);
 }   
+

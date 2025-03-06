@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(89, 82, 82);
+    background-color: rgb(56, 49, 49);
     color: white;
     padding: 0;
     margin: 0;
@@ -41,7 +41,19 @@ body{
     justify-content: space-evenly;
 }
 
-#video1, #video2, #video3, #video4, #video5, #video6 {
+.anderevideos2{
+    
+
+    position: absolute;
+    bottom: -20%;
+    width: 99.5%;
+    height: 20%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+#video1, #video2, #video3, #video4, #video5, #video6, #video7, #video8, #video9, #video10 {
     border: 4px solid white;
     cursor: pointer;
     width: 14.5%; 
@@ -49,7 +61,7 @@ body{
     object-fit: cover; 
 }
 
-#video1:hover, #video2:hover, #video3:hover, #video4:hover, #video5:hover, #video6:hover {
+#video1:hover, #video2:hover, #video3:hover, #video4:hover, #video5:hover, #video6:hover, #video7:hover, #video8:hover, #video9:hover, #video10:hover {
    transform: scale(1.1);
 }
 

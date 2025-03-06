@@ -47,3 +47,37 @@ function video3(){
             mainvideocontainer.innerHTML = '<iframe src="https://www.youtube.com/embed/E3Huy2cdih0?si=VGKj0FZAUogtySV8"  style="width: 100%; height: 100%; object-fit: cover;title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
               
             }
+
+            function video7(){
+
+                let mainvideocontainer = document.getElementById("mainvideo");
+                
+                mainvideocontainer.innerHTML = '<iframe src="https://www.youtube.com/embed/qLZenOn7WUo?si=eLlrs3U2pMBVugJQ"  style="width: 100%; height: 100%; object-fit: cover;title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
+                  
+                }
+    
+
+                function video8(){
+
+                    let mainvideocontainer = document.getElementById("mainvideo");
+                    
+                    mainvideocontainer.innerHTML = '<iframe src="https://www.youtube.com/embed/R5TUYKAzGZs?si=4zLVIZgJZten-e41"  style="width: 100%; height: 100%; object-fit: cover;title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
+                      
+                    }
+
+
+                    function video9(){
+
+                        let mainvideocontainer = document.getElementById("mainvideo");
+                        
+                        mainvideocontainer.innerHTML = '<iframe src="https://www.youtube.com/embed/l_lR8Rbqbq0?si=57jBhKpiTdoGTqy7"  style="width: 100%; height: 100%; object-fit: cover;title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
+                          
+                        }
+
+                        function video10(){
+
+                            let mainvideocontainer = document.getElementById("mainvideo");
+                            
+                            mainvideocontainer.innerHTML = '<iframe src="https://www.youtube.com/embed/3HbZQ9KZD94?si=txl8wUATEyqIonND"  style="width: 100%; height: 100%; object-fit: cover;title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
+                              
+                            }
